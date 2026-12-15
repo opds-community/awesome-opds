@@ -13,6 +13,7 @@ OPDS (Open Publication Distribution System) is an open standard meant to facilit
 
 * [E-kirjasto](https://play.google.com/store/apps/details?id=fi.kansalliskirjasto.ekirjasto)
 * [FBReader](https://play.google.com/store/apps/details?id=org.geometerplus.zlibrary.ui.android)
+* [Lector](https://play.google.com/store/apps/details?id=app.lectorreader.audiobook)
 * [Moon+ Reader](https://play.google.com/store/apps/details?id=com.flyersoft.moonreader)
 * [PocketBook Reader](https://play.google.com/store/apps/details?id=com.obreey.reader)
 * [The Palace Project](https://play.google.com/store/apps/details?id=org.thepalaceproject.palace)

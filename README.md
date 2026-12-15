@@ -62,3 +62,7 @@ OPDS (Open Publication Distribution System) is an open standard meant to facilit
 ### Swift
 
 * [Readium Mobile (Swift)](https://github.com/readium/swift-toolkit)
+
+## Public Catalogs
+
+* [Library of Alexandria](https://opds.libraryofalexandria.com/opds/root.xml) - OPDS 1.2 catalog of 1,157 free classic books in EPUB and PDF from [The Library of Alexandria](https://libraryofalexandria.com) ([source & feed spec](https://github.com/ltvspot/library-of-alexandria-opds)).

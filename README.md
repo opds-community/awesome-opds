@@ -16,6 +16,7 @@ OPDS (Open Publication Distribution System) is an open standard meant to facilit
 * [Moon+ Reader](https://play.google.com/store/apps/details?id=com.flyersoft.moonreader)
 * [PocketBook Reader](https://play.google.com/store/apps/details?id=com.obreey.reader)
 * [The Palace Project](https://play.google.com/store/apps/details?id=org.thepalaceproject.palace)
+* [TritonPanels](https://play.google.com/store/apps/details?id=com.tritonapps.tritonpanels)
 
 ### eReaders
 
@@ -28,6 +29,7 @@ OPDS (Open Publication Distribution System) is an open standard meant to facilit
 * [The Palace Project](https://apps.apple.com/us/app/the-palace-project/id1574359693e)
 * [Panels - Comic Reader](https://apps.apple.com/us/app/panels-comic-reader/id1236567663)
 * [PocketBook Reader](https://apps.apple.com/us/app/pocketbook-reader/id805488884)
+* [TritonPanels](https://apps.apple.com/app/id6782908043)
 * [Yomu Ebook Reader](https://apps.apple.com/us/app/yomu-ebook-reader/id562211012)
 
 ### Linux
